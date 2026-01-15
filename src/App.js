@@ -5,9 +5,9 @@ function App() {
   return (
     <div className="App">
       <header className="App-header">
-        <Demo text="Hello World" variant="Light" />
+        <Demo title="Hello World" content="Content" />
         <div style={{ height: 16 }} />
-        <Demo text="Hello Dark" variant="Dark" />
+        <Demo title="Hello Dark" content="Content" />
       </header>
     </div>
   );

@@ -7,14 +7,13 @@ export default declareComponent(Demo, {
     description: 'A demo component',
     group: 'Info',
     props: {
-        text: props.Text({
-            name: "Text",
+        title: props.Text({
+            name: "Title",
             defaultValue: "Hello World",
         }),
-        variant: props.Variant({
-            name: "Variant",
-            options: ["Light", "Dark"],
-            defaultValue: "Light",
+        content: props.Text({
+            name: "Content",
+            defaultValue: "Content",
         }),
     },
 });

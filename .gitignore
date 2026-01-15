@@ -6,6 +6,7 @@
 /dist
 /build
 .pnp.js
+.env
 
 # testing
 /coverage
