@@ -1,0 +1,17 @@
+{
+  "library": {
+    "name": "demo-component",
+    "components": [
+      "./src/**/*.webflow.@(js|jsx|mjs|ts|tsx)"
+    ],
+    "id": "pedro-test",
+    "description": "Example React component"
+  },
+  "telemetry": {
+    "global": {
+      "allowTelemetry": true,
+      "lastPrompted": 1768511975912,
+      "version": "1.10.0"
+    }
+  }
+}
